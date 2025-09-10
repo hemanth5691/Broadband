@@ -301,11 +301,9 @@ def init_database():
             "updated_at": datetime.utcnow()
         }
         db.system_config.insert_one(config_data)
- 
 
 # CSS Styling
 def inject_css():
-    
     st.markdown("""
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
@@ -493,7 +491,7 @@ def inject_css():
         align-items: center;
         margin-bottom: 2rem;
         text-align: center;
-        padding: 5rem;
+        padding: 1.5rem;
         background: rgba(255, 255, 255, 0.1);
         border-radius: 10px;
         backdrop-filter: blur(10px);
@@ -860,6 +858,19 @@ def inject_css():
         font-weight: 600;
     }
     
+    /* Fixed Sidebar Styles */
+    [data-testid="stSidebar"] {
+        min-width: 300px !important;
+        max-width: 300px !important;
+    }
+    
+    button[title="View sidebar"] {
+        display: none !important;
+    }
+    
+    .css-1lcbmhc.e1fqkh3o4 {
+        display: none !important;
+    }
     </style>
     """, unsafe_allow_html=True)
 
